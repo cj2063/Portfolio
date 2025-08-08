@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chirag's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/d7452feddb.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="Images/logo.png" alt="logo">
+            <ul>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-text">
+            <p>Hello, I'm <span>Chirag Jain</span><br> from Jaipur, India. </p>
+            <h1>A 2nd year B-Tech Student</h1>
+        </div>
+    </div>
+<!------------about---------->
+</div>
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="Images/about1.jpg" >
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title"> About Me</h1>
+                <p> I am Chirag Jain, a second year B-Tech student studying at SRM Institute of Science and Technology.
+                    If I describe myself in a phrase, none can be better than "A Jack of all trades". I love interarcting with people and can call myself an ambivert.
+                    I am an apt Public Speaker and possess a good set of vocabulary. I am a team player and have gained ample experience by working in many clubs and events.
+                    I am an aspiring software devloper who wishes to become a decent coder in the near future. Currently seeking clearity in the concepts of Dat Structures and Algorithms,
+                    this aspiring computer science engineer wishes to explore the realm of Data Analytics in the future.
+                    Talking about my co-curricular feats, I am a regular emcee for the events of AARUUSH, the national-level techno-management fest and have also participated in various hackathons.
+                    I am also a huge football fan who likes to watch matches and listening to music in my leisure time
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('Education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="Skills">
+                    <ul>
+                        <li><span> Public Speaking</span><br> Have emceed in a number of events as well as conducted Pannel Discussions.</li>
+                        <li><span> Content Writing</span><br> Have the skillset to write proffessional documentations and personal blogs.</li>
+                        <li><span> C++ Programmer</span><br> Thorough with the concepts of coding languages like C and C++</li>
+                        <li><span> Python Programmer </span><br>Exploring the vast see of Python Libraries</li>
+                        <li><span> HTML and CSS </span><br>Front-end Development basics</li>
+                        <li><span> Currently Learning Data Strucures </span><br> Trying to enhance my programming skills by learning Data Structures and Algorithms.</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="Experience">
+                    <ul>
+                        <li><span> 2022-Current </span><br> Committee Member for AARUUSH-Public Relations</li>
+                        <li><span> 2022-2023 </span><br> Team Member, Directorate of Alumni Affairs</li>
+                        <li><span> 2022-Current </span><br> Team Member, Placfv's, Directorate of Career Centre</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="Education">
+                    <ul>
+                        <li><span> 2022-2026</span><br> B-Tech in CSE with specialisation in Cloud Computing <br> from SRM Institute of Science and Technology, Chennai.</li>
+                        <li><span> 2022</span><br> Senior Secondary Schooling from Jayshree Periwal High School <br> Passed CBSE 12th Board with 90% Marks.</li>
+                        <li><span> 2020</span><br> Secondary Schooling from DAV Centenary Public School <br> Passed CBSE 10th Bard with 96% Marks.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!------------------Portfolio-->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="Images/calc.png" >
+                <div class="layer">
+                    <h3>Matrix Calculator</h3>
+                    <p> This matrix calculator can help you to perform various matrix calculations
+                        like Transpose, Addition, Multiplication, Determinant and Inverse Matrix Calculation.
+                    </p>
+                    <a href="#"><i class="fa-solid fa-calculator"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="Images/work-3.png" >
+                <div class="layer">
+                    <h3>Employee Management System</h3>
+                    <p> This simple project created in python helps you to manage all your employee data ranging from their salaries to their postion and experience.
+                    </p>
+                    <a href="#"><i class="fa-solid fa-user"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">More Projects coming soon....</a>
+    </div>
+
+</div>
+<!----------contact-->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-envelope"></i>  jainchirag.jc14@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>  8058121443</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/itschirag_j13/"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/chirag-jain-0053a1268/"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="" download class="btn btn2">Download Resume</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="text" name="E-mail" placeholder="Your Email Id" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message/Queries"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Cpoyright © Chirag Jain, SRMIST.</p>
+    </div>
+</div>
+
+
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbzJjK_qtaio8LQ-Wq-mbJdwlqvWxFGXHF9yNn4I80SAofp84305kc5LEDgCRZvbgjpAEg/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+  
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+            msg.innerHTML = "Message sent successfully"
+            setTimeout(function(){
+                msg.innerHTML = ""
+            },5000)
+            form.reset()
+        })
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+</body>
+</html>
